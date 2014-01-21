@@ -6,3 +6,6 @@ Welcome to the pages wiki!
 
 # Seriously
 I want to know [what is up](#What-Is-Up)
+
+# Links
+Here are some [links](links).
