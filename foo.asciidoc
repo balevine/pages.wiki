@@ -1,5 +1,12 @@
-# Foo
+#bar[foo]
+
+= Foo
 
 Things that are nice
+Things that are nice
+Things that are nice
+Things that are nice
+Things that are nice
+Things that are nice
 
-## Bar
+== Bar
