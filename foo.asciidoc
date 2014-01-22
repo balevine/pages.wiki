@@ -1,4 +1,4 @@
-link:bar[Bar]
+link:#bar[Bar]
 
 = Foo
 
