@@ -1,13 +1,13 @@
 Welcome to the pages wiki!
 
-# Intro
+## Intro
 
-# What Is Up
+## What Is Up
 
-# Seriously
+## Seriously
 I want to know [what is up](#What-Is-Up)
 
-# Links
+## Links
 Here are some [links](links).
 Link to [A New Page](New-Page).
 Link to [[Another New Page|Another-New-Page]].
