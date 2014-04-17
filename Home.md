@@ -8,9 +8,10 @@ Welcome to the pages wiki!
 I want to know [what is up](#What-Is-Up)
 
 ## Links
-Here are some [links](links).
-Link to [A New Page](New-Page).
-Link to [[Another New Page|Another-New-Page]].
+Here are some [links](links).  
+Link to [A New Page](New-Page).  
+Link to [[Another New Page|Another-New-Page]].  
+Does [['this link'|work]]
 
 
 
