@@ -11,9 +11,8 @@ I want to know [what is up](#What-Is-Up)
 Here are some [links](links).  
 Link to [A New Page](New-Page).  
 Link to [[Another New Page|Another-New-Page]].  
-Does [[`this link`|work]]
-
-
+Does [[`this link`|work]]  
+How about this? [["@" expansion done on variables|Variable expansion]]  
 
 
 
